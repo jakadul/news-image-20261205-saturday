@@ -34,7 +34,7 @@ LEADS = [
          src="Reuters · Al Jazeera", badge="CONFIRMED", lon=31.5, lat=49.8),
     dict(id=2, scene="rekodiq", kicker="Pakistan · Attack", tag="8 HOSTAGES DEAD", cont="Asia", field="terror",
          head="Pakistan mine siege ends: 8 hostages dead",
-         body="Army kills all 7 gunmen at Reko Diq; 3 foreigners among the dead.",
+         body="Troops killed all 7 gunmen; the 8 dead hostages include 3 foreigners.",
          why="A big foreign mine is shut.",
          src="BBC · Reuters", badge="CONFIRMED", lon=62.2, lat=29.1),
     dict(id=3, scene="forthood", kicker="United States · Justice", tag="FIRST SINCE 1961", cont="N. America",
@@ -75,10 +75,10 @@ PANELS = [
          head="Tianwen-2 collects asteroid samples",
          body="Probe touched Kamo'oalewa, 03:59 UTC.",
          src="CNSA · SpaceNews", badge="OFFICIAL", lon=116.4, lat=39.9),
-    dict(id=11, scene="cipher", kicker="Tech · Security", tag="CRYPTO FLAWS", cont="N. America", field="tech",
-         head="AI finds flaws in web encryption",
-         body="Anthropic, OpenAI: no immediate threat.",
-         src="AP · joint statement", badge="OFFICIAL", lon=-122.4, lat=37.8),
+    dict(id=11, scene="uganda", kicker="Uganda · Roads", tag="10 KILLED", cont="Africa", field="disaster",
+         head="Bus and taxi collide, killing 10",
+         body="Six more badly hurt in Kassanda district.",
+         src="Daily Monitor · Xinhua", badge="CONFIRMED", lon=31.8, lat=0.6),
     dict(id=12, scene="football", kicker="England · Football", tag="CHE 3-0 LIV", cont="Europe", field="sport",
          head="Chelsea beat Liverpool 3-0",
          body="Liverpool had a man sent off at Stamford Bridge.",
@@ -91,7 +91,7 @@ PANELS = [
 
 # Briefs: (number, place, text, source, continent, field)
 BRIEFS = [
-    (14, "Uganda", "Bus-taxi crash kills 10", "Monitor", "Africa", "disaster"),
+    (14, "Bolivia", "Diesel strike in 6th day", "Al Jazeera", "S. America", "business"),
     (15, "Ukraine", "Zaporizhzhia strike kills 4", "Reuters", "Europe", "war"),
     (16, "Saudi", "Missile hits Farasan pier", "Coalition", "Asia", "war"),
     (17, "Hormuz", "Tanker hit, 3 hurt", "Times of Israel", "Asia", "security"),
@@ -101,7 +101,7 @@ BRIEFS = [
     (21, "Qatar", "Guterres: Gaza 'punishment'", "AP", "Asia", "politics"),
     (22, "Israel", "Ties Gaza exit to disarming", "AP", "Asia", "politics"),
     (23, "Belgium", "De Wever calls talks", "Reuters", "Europe", "politics"),
-    (24, "Pakistan", "Barrick halts Reko Diq", "Barrick", "Asia", "business"),
+    (24, "Tech", "AI labs find crypto weak spots", "AP", "N. America", "tech"),
     (25, "India", "SpiceJet grounds flights", "PTI", "Asia", "business"),
     (26, "Vatican", "Pope's concert for the poor", "CWR", "Europe", "culture"),
     (27, "Crypto", "Bitcoin at 2024 low", "FX Leaders", "N. America", "business"),
@@ -115,10 +115,12 @@ BRIEFS = [
 ]
 
 DATE_CHECK = [
-    "Fujian tunnel fire (late 4 Dec)",
-    "the F-16 crash itself (4 Dec)",
-    "Nigeria's Plateau attacks (3-4 Dec)",
-    "Sydney heat (4 Dec)",
+    "Fujian fire 4 Dec",
+    "US F-16 crash 4 Dec",
+    "Nigeria Plateau 3-4 Dec",
+    "Sydney heat 4 Dec",
+    "Greek cyberattack 4 Dec",
+    "Mauritania boat 1 Dec",
 ]
 
 

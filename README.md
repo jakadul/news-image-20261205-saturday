@@ -40,10 +40,10 @@ MAKEFUN_OUTPUT_DIR=out node main.ts
 | 8 | The Gambia votes with marbles; Barrow seeks a third term | AP; France 24 |
 | 9 | Stones thrown at María Corina Machado's convoy | Reuters (US News); Jerusalem Post |
 | 10 | Tianwen-2 touches asteroid Kamo'oalewa and collects samples | CNSA (Xinhua); SpaceNews |
-| 11 | Anthropic and OpenAI: AI models found weaknesses in some internet cryptography | AP (US News); joint statement; Korea Times |
+| 11 | Bus and taxi collide in Kassanda, Uganda: 10 dead, 6 badly hurt | Daily Monitor; Xinhua |
 | 12 | Chelsea 3-0 ten-man Liverpool | ESPN; Kickoff |
 | 13 | Hadjar takes his first F1 pole in Abu Dhabi | Formula1.com; Road & Track |
-| 14 | Bus and taxi collide in Kassanda, Uganda: 10 dead | Daily Monitor; Xinhua |
+| 14 | Bolivia: drivers' strike over the diesel price enters its sixth day (began Mon 30 Nov) | Al Jazeera; Latin Times |
 | 15 | Strike on Zaporizhzhia city kills 4 | Al Jazeera/Reuters |
 | 16 | Houthi missile hits a pier at Farasan port, no injuries | Saudi-led coalition; CNBC |
 | 17 | Tanker hit by an unknown projectile in Hormuz, 3 injured | Times of Israel live blog |
@@ -53,7 +53,7 @@ MAKEFUN_OUTPUT_DIR=out node main.ts
 | 21 | Guterres condemns "collective punishment" of Gaza at the Doha Forum | AP |
 | 22 | Israel ties a Gaza withdrawal to Hamas disarming | AP |
 | 23 | Belgium's De Wever calls talks to save the coalition | Reuters |
-| 24 | Barrick halts work at Reko Diq | Barrick statement; Reuters |
+| 24 | Anthropic and OpenAI: AI models found weaknesses in some internet cryptography | AP (US News); joint statement; Korea Times |
 | 25 | SpiceJet suspends scheduled flights 5–10 December | PTI (Siasat); Business Today |
 | 26 | Pope Leo XIV hosts the Concert with the Poor in the Paul VI Hall | Catholic World Report; Vatican Media |
 | 27 | Bitcoin falls to its lowest since 2024 | FX Leaders; 24/7 Wall St |
@@ -66,6 +66,7 @@ MAKEFUN_OUTPUT_DIR=out node main.ts
 | 34 | Six "human zoo" victims buried in French Guiana | AP (via Wikipedia Current events); SCMP |
 
 Left out as not 5 December: the Fujian tunnel fire (late 4 Dec), the US F-16 crash itself (4 Dec), the Plateau
-attacks in Nigeria (3–4 Dec), Sydney's heatwave (4 Dec).
+attacks in Nigeria (3–4 Dec), Sydney's heatwave (4 Dec), the cyberattack on Greece's government systems (began
+Friday 4 Dec) and the migrant boat that capsized off Mauritania (1 Dec).
 
 License: MIT (see LICENSE).

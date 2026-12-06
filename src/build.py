@@ -81,7 +81,7 @@ def page():
  <div class="map"><div class="maph">Where it happened <span>pins = story numbers · red = lead</span></div>{world_map(pins, *MAP)}</div>
  <div class="also"><div class="alsoh">Also on Saturday 5 December</div><ul>{briefs}</ul></div>
 </section>
-<footer><div class="check"><b>Date check · left out, not 5 Dec:</b> {" · ".join(E(x) for x in DATE_CHECK)}</div>
+<footer><div class="check"><b>Date check · not 5 Dec:</b> {" · ".join(E(x) for x in DATE_CHECK)}</div>
 <div class="legend">{legend} <span class="rec"><b>A record, not a forecast:</b> compiled 6 Dec from 5 Dec reports</span></div></footer>
 </body></html>"""
 
