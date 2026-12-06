@@ -12,7 +12,7 @@ E = html.escape
 BADGE = {"CONFIRMED": "#1f7a3a", "OFFICIAL": "#1f4f8f", "REPORTED": "#b26a00", "CLAIM": "#6b3fa0"}
 LEAD_ART = (330, 74)
 SMALL_ART = (196, 62)
-MAP = (382, 156)
+MAP = (324, 150)
 NUM_COLOURS = ["#b3261e", "#1f7a3a", "#c25e00", "#6b3fa0", "#1f4f8f"]
 
 
@@ -42,7 +42,7 @@ def card(s, cls, art):
         foot = f'<div class="foot"><span class="src">{E(s["src"])}</span>{badge}</div>'
         art_badge = ""
     else:  # small cards: the badge sits on the drawing's lower edge to leave room for text
-        foot = ""
+        foot = f'<div class="foot"><span class="src">{E(s["src"])}</span></div>'
         art_badge = f'<span class="artbadge">{badge}</span>'
     return (f'<article class="p {cls}"><div class="art">{SCENES[s["scene"]](*art)}'
             f'<span class="no">{s["id"]}</span><span class="tag">{E(s["tag"])}</span>{art_badge}</div>'
@@ -78,7 +78,7 @@ def page():
 <section class="row">{row1}</section>
 <section class="row">{row2}</section>
 <section class="bottom">
- <div class="map"><div class="maph">Where it happened <span>pins = story numbers · red = lead</span></div>{world_map(pins, *MAP)}</div>
+ <div class="map"><div class="maph">Where it happened <span>pins = story numbers</span></div>{world_map(pins, *MAP)}</div>
  <div class="also"><div class="alsoh">Also on Saturday 5 December</div><ul>{briefs}</ul></div>
 </section>
 <footer><div class="check"><b>Date check · not 5 Dec:</b> {" · ".join(E(x) for x in DATE_CHECK)}</div>
