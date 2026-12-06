@@ -29,7 +29,7 @@ def page():
     pins = [(s["id"], s["lon"], s["lat"], "#b3261e" if s["id"] <= 3 else "#1d3557") for s in stories]
     nums = "".join(f'<div class="num"><b>{E(v)}</b><span>{E(t)}</span></div>' for v, t in NUMBERS)
     tl = "".join(f'<li><b>{E(t)}</b> {E(x)}</li>' for t, x in TIMELINE)
-    leads = "".join(panel(s, "lead", 330, 84) for s in LEADS)
+    leads = "".join(panel(s, "lead", 330, 70) for s in LEADS)
     row1 = "".join(panel(s, "small", 196, 58) for s in PANELS[:5])
     row2 = "".join(panel(s, "small", 196, 58) for s in PANELS[5:])
     briefs = "".join(f'<li><span class="bn">{n}</span><b>{E(p)}</b> {E(t)} <i>{E(src)}</i></li>'
@@ -40,7 +40,7 @@ def page():
  <h1>Saturday 5 December 2026</h1>
  <div class="dek">Russian strikes kill 12 in Ukraine · Pakistan mine siege ends · Fort Hood gunman executed</div>
  <div class="count"><b>{n_total}</b>STORIES<br>6 REGIONS</div>
- <div class="hmap">{world_map(pins, 250, 90)}</div>
+ <div class="hmap">{world_map(pins, 250, 90)}<span class="ml">PINS 1–13</span></div>
 </header>
 <section class="nums"><div class="numhead">SATURDAY<br>IN NUMBERS</div>{nums}</section>
 <section class="tl"><span class="tlh">THE DAY IN UTC</span><ol>{tl}</ol></section>

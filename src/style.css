@@ -24,11 +24,11 @@ h1 { font-size: 40px; line-height: 1.02; margin-top: 1px; }
 .tl li b { color: #13213a; background: #ffe08a; padding: 0 4px; border-radius: 3px; }
 
 .leads, .row { display: grid; gap: 8px; margin: 6px 10px 0; }
-.leads { grid-template-columns: repeat(3, 1fr); height: 264px; }
+.leads { grid-template-columns: repeat(3, 1fr); height: 250px; }
 .row { grid-template-columns: repeat(5, 1fr); height: 190px; }
 .p { background: #fff; border: 1px solid #cfc7b4; border-radius: 6px; overflow: hidden; display: flex; flex-direction: column; }
 .art { position: relative; line-height: 0; }
-.lead .art { height: 84px; }
+.lead .art { height: 70px; }
 .small .art { height: 58px; }
 .art svg { width: 100%; height: 100%; }
 .no { position: absolute; left: 6px; top: 6px; width: 24px; height: 24px; border-radius: 50%; background: #b3261e; color: #fff;
@@ -50,13 +50,13 @@ h1 { font-size: 40px; line-height: 1.02; margin-top: 1px; }
 .small .src { display: none; }
 .badge { color: #fff; font-size: 13px; font-weight: 800; padding: 2px 5px; border-radius: 3px; line-height: 1.1; white-space: nowrap; }
 
-.bottom { display: flex; gap: 8px; margin: 6px 10px 0; height: 132px; }
+.bottom { display: flex; gap: 8px; margin: 6px 10px 0; height: 146px; }
 .map { width: 262px; background: #fff; border: 1px solid #cfc7b4; border-radius: 6px; padding: 3px 4px; }
 .maph, .alsoh { font-size: 13px; font-weight: 900; color: #13213a; margin-bottom: 2px; }
 .also { flex: 1; min-width: 0; overflow: hidden; background: #13213a; color: #fff; border-radius: 6px; padding: 4px 10px; }
 .also .alsoh { color: #ffc857; }
 .also ul { list-style: none; columns: 3; column-gap: 12px; }
-.also li { font-size: 13px; line-height: 1.22; margin-bottom: 4px; overflow: hidden; white-space: nowrap; break-inside: avoid; }
+.also li { font-size: 13px; line-height: 1.18; margin-bottom: 1px; overflow: hidden; white-space: nowrap; break-inside: avoid; }
 .also li b { color: #ffc857; font-size: 13px; margin-right: 3px; }
 .also li i { color: #a9b6cc; font-style: normal; font-size: 13px; }
 .bn { display: inline-block; min-width: 20px; color: #9fb3d1; font-weight: 800; }
@@ -69,3 +69,4 @@ footer { margin: 5px 10px 0; font-size: 13px; line-height: 1.3; }
 .made { float: right; color: #5b6069; }
 .hmap { position: absolute; right: 10px; top: 5px; width: 250px; height: 90px; border-radius: 4px; overflow: hidden; }
 .dek { max-width: 740px; }
+.hmap .ml { position: absolute; left: 3px; bottom: 3px; background: rgba(19,33,58,.85); color: #ffc857; font-size: 13px; font-weight: 800; padding: 0 4px; border-radius: 3px; line-height: 1.3; }

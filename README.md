@@ -15,7 +15,7 @@ MAKEFUN_OUTPUT_DIR=out node main.ts
 ## Design rules
 
 - All text is at least 13 px (the renderer reports anything smaller), and the page was checked downscaled to 768 px.
-- Three lead stories about people (war, attack, execution), ten drawn panels, ten one-line briefs, a map, a UTC timeline,
+- Three lead stories about people (war, attack, execution), ten drawn panels, twenty-one one-line briefs, a map, a UTC timeline,
   a numbers strip and a date-check strip of stories left out because they belong to another day.
 - Every story carries a status: CONFIRMED (two or more outlets), OFFICIAL (government, army, league or company
   statement), REPORTED (one outlet), CLAIM (one side, unverified).
@@ -28,7 +28,7 @@ MAKEFUN_OUTPUT_DIR=out node main.ts
 | 2 | Reko Diq mine siege ends: 8 hostages, 1 soldier, 7 gunmen dead | BBC (via Wikipedia Current events); Reuters; Barrick |
 | 3 | Army firing squad executes Fort Hood gunman Nidal Hasan | Military Times; Washington Post; CBS News |
 | 4 | Gaza camps flooded; WHO: 570 meningitis cases since mid-October | Al Jazeera; WHO |
-| 5 | Truck fire in Fujian highway tunnel kills 26 (near midnight, reported Saturday) | AP; Xinhua; CCTV |
+| 5 | Tianwen-2 touches asteroid Kamo'oalewa and collects samples | CNSA (Xinhua); SpaceNews |
 | 6 | Saudi-led coalition downs Houthi missile and drone aimed at Riyadh | CNBC; Saudi Gazette |
 | 7 | Iran claims 5 tankers exploded in the Strait of Hormuz (unverified) | AP (via The Hill/CBS17); Times of Israel |
 | 8 | The Gambia votes with marbles; Barrow seeks a third term | AP; France 24 |
@@ -38,17 +38,28 @@ MAKEFUN_OUTPUT_DIR=out node main.ts
 | 12 | Chelsea 3-0 ten-man Liverpool | ESPN; Kickoff |
 | 13 | Anthropic and OpenAI: AI models found weaknesses in some internet cryptography | AP (US News); joint statement; Korea Times |
 | 14 | Strike on Zaporizhzhia city kills 4 | Al Jazeera/Reuters |
-| 15 | Hadjar takes first F1 pole in Abu Dhabi | Formula1.com; Racer |
-| 16 | Mangione letter: "certainly not a hero", asks for at most 25 years | NPR; CBC |
-| 17 | Nauru requires HIV tests for travellers from Fiji | ABC (Australia); AFP |
-| 18 | SpiceJet suspends scheduled flights 5–10 December | PTI (Siasat); Business Today |
-| 19 | Six "human zoo" victims buried in French Guiana | AP (via Wikipedia Current events); SCMP |
-| 20 | Guterres condemns "collective punishment" of Gaza at Doha Forum | AP |
-| 21 | Hezbollah's Qassem launches a campaign against the Lebanese government | Reuters |
-| 22 | Belgium's De Wever calls Monday talks to save the coalition | Reuters |
-| 23 | Russia says it downed 92 Ukrainian drones | Russian defence ministry via Al Jazeera |
+| 15 | Bus and taxi collide in Uganda, 10 dead | Daily Monitor |
+| 16 | Myanmar monks rally against the ICJ ruling | AP |
+| 17 | Thousands march for a slain chef | AP |
+| 18 | Mangione letter: "certainly not a hero" | NPR; CBC |
+| 19 | Nauru requires HIV tests for travellers from Fiji | ABC (Australia); AFP |
+| 20 | Hadjar takes first F1 pole in Abu Dhabi | Formula1.com; Racer |
+| 21 | SpiceJet suspends scheduled flights 5–10 December | PTI (Siasat); Business Today |
+| 22 | Six "human zoo" victims buried in French Guiana | AP (via Wikipedia Current events); SCMP |
+| 23 | Barrick halts work at Reko Diq | Barrick statement; Reuters |
+| 24 | Guterres condemns "collective punishment" of Gaza at Doha Forum | AP |
+| 25 | Israel ties a Gaza withdrawal to Hamas disarming | AP |
+| 26 | Hezbollah's Qassem launches a campaign against the Lebanese government | Reuters |
+| 27 | Belgium's De Wever calls talks to save the coalition | Reuters |
+| 28 | Russia says it downed 92 Ukrainian drones | Russian defence ministry via Al Jazeera |
+| 29 | Houthi missile hits a pier at Farasan port, no injuries | Saudi-led coalition; CNBC |
+| 30 | Tanker hit by an unknown projectile in Hormuz, 3 injured | Times of Israel live blog |
+| 31 | Iran's army says Friday's US F-16 was downed by another US F-16 (claim) | Times of Israel/AP |
+| 32 | Sudan: drone strikes in West Kordofan kill 35 (Friday night, first reported Saturday) | Radio Tamazuj; Darfur24 |
+| 33 | Pope Leo XIV hosts the Concert with the Poor in the Paul VI Hall | Catholic World Report; Vatican Media |
+| 34 | Landslide in Kunar, Afghanistan, kills 3 | Xinhua (via Wikipedia Current events) |
 
-Left out as not 5 December: the US F-16 crash near Hormuz (Friday 4 Dec), Sydney's heatwave (4 Dec),
-the Papua unrest toll (4 Dec), the Mauritania boat sinking (1 Dec).
+Left out as not 5 December: the Fujian tunnel fire (late 4 Dec), the US F-16 crash itself (4 Dec), the Plateau
+attacks in Nigeria (3–4 Dec), Sydney's heatwave (4 Dec).
 
 License: MIT (see LICENSE).
