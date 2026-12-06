@@ -18,7 +18,7 @@ with sync_playwright() as p:
     pg.goto(html_path.as_uri())
     pg.wait_for_timeout(300)
     pg.screenshot(path=str(out))
-    print("overflow:", pg.evaluate("""[...document.querySelectorAll('.txt, .txt p, h2, .why, .also, .check, .legend, .num, .dek, .tl')]
+    print("overflow:", pg.evaluate("""[...document.querySelectorAll('.txt, .txt p, h2, .why, .also, .also li, .kick, .check, .legend, .num, .dek, .tl, .maph')]
         .filter(e => e.scrollHeight > e.clientHeight + 1 || e.scrollWidth > e.clientWidth + 1)
         .map(e => e.className + ': ' + e.innerText.slice(0, 50))"""))
     print("small text:", pg.evaluate("""[...document.querySelectorAll('body *')].filter(e => !(e.closest('svg'))

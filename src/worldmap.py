@@ -19,7 +19,7 @@ def world_map(pins, w, h):
             if max(p[1] for p in ring) < LAT1:
                 continue
             out.append('<polygon points="' + " ".join("%.1f,%.1f" % xy(*p) for p in ring)
-                       + '" fill="#f3eddc" stroke="#9aa5a8" stroke-width=".5"/>')
+                       + '" fill="#e6d8b2" stroke="#8a8470" stroke-width=".5"/>')
     # spread overlapping pins apart
     r = 7.5 if w < 220 else 9
     pos = [list(xy(lon, lat)) for _, lon, lat, _ in pins]

@@ -266,5 +266,66 @@ def asteroid(w, h):
     return _svg(w, h, b, "#05070f")
 
 
+def sudan(w, h):
+    """Night road in West Kordofan: a drone over a burnt-out Land Cruiser and a tea stall."""
+    b = _grad("sd", "#1a1630", "#a5583a")
+    b += f'<rect width="{w}" height="{h}" fill="url(#gsd)"/>'
+    b += f'<rect y="{h * .66:.0f}" width="{w}" height="{h * .34:.0f}" fill="#c8915a"/>'
+    b += f'<rect y="{h * .76:.0f}" width="{w}" height="{h * .1:.0f}" fill="#8a6440"/>'
+    # wrecked vehicle with smoke
+    x = w * .5
+    b += (f'<rect x="{x:.0f}" y="{h * .6:.0f}" width="{w * .2:.0f}" height="{h * .16:.0f}" rx="3" fill="#2b2b2b"/>'
+          f'<circle cx="{x + 8:.0f}" cy="{h * .78:.0f}" r="5" fill="#111"/><circle cx="{x + w * .2 - 8:.0f}" cy="{h * .78:.0f}" r="5" fill="#111"/>')
+    for i, (dx, dy, r) in enumerate([(.06, .5, 9), (.1, .38, 11), (.05, .24, 12)]):
+        b += f'<circle cx="{x + w * dx:.0f}" cy="{h * dy:.0f}" r="{r}" fill="#555" opacity="{.75 - i * .15:.2f}"/>'
+    b += f'<path d="M{x + w * .07:.0f} {h * .6:.0f} q6 -14 12 0 q4 -9 8 0" fill="#ff8a3d"/>'
+    # drone silhouette
+    dx, dy = w * .2, h * .2
+    b += (f'<path d="M{dx - 22:.0f} {dy:.0f} L{dx + 22:.0f} {dy:.0f} L{dx + 4:.0f} {dy + 5:.0f} L{dx - 4:.0f} {dy + 5:.0f}Z" fill="#0b0b12"/>'
+          f'<rect x="{dx - 3:.0f}" y="{dy - 4:.0f}" width="6" height="12" fill="#0b0b12"/>'
+          f'<line x1="{dx:.0f}" y1="{dy + 8:.0f}" x2="{x + w * .08:.0f}" y2="{h * .58:.0f}" stroke="#ffd27a" stroke-width="1.5" stroke-dasharray="4 3"/>')
+    # tea stall
+    b += (f'<rect x="{w * .82:.0f}" y="{h * .56:.0f}" width="{w * .14:.0f}" height="{h * .2:.0f}" fill="#7a3b1e"/>'
+          f'<path d="M{w * .8:.0f} {h * .56:.0f} L{w * .98:.0f} {h * .56:.0f} L{w * .89:.0f} {h * .44:.0f}Z" fill="#d6a84a"/>')
+    return _svg(w, h, b, "#1a1630")
+
+
+def uganda(w, h):
+    """A bus and a minibus taxi after a head-on crash on a country road."""
+    b = _grad("ug", "#9fd0f0", "#e9f3e2")
+    b += f'<rect width="{w}" height="{h}" fill="url(#gug)"/>'
+    b += f'<path d="M0 {h * .5:.0f} Q{w * .3:.0f} {h * .36:.0f} {w * .6:.0f} {h * .5:.0f} T{w} {h * .46:.0f} L{w} {h} L0 {h}Z" fill="#5f9b45"/>'
+    b += f'<rect y="{h * .68:.0f}" width="{w}" height="{h * .22:.0f}" fill="#9a6b45"/>'
+    # bus (yellow) from the left, taxi (white/blue chequer) from the right, meeting in the middle
+    b += (f'<rect x="{w * .08:.0f}" y="{h * .44:.0f}" width="{w * .42:.0f}" height="{h * .3:.0f}" rx="5" fill="#f2b705"/>'
+          + "".join(f'<rect x="{w * .11 + i * w * .07:.0f}" y="{h * .49:.0f}" width="{w * .05:.0f}" height="{h * .09:.0f}" fill="#bfe3f5"/>' for i in range(5))
+          + f'<circle cx="{w * .16:.0f}" cy="{h * .76:.0f}" r="7" fill="#111"/><circle cx="{w * .42:.0f}" cy="{h * .76:.0f}" r="7" fill="#111"/>')
+    b += (f'<rect x="{w * .5:.0f}" y="{h * .52:.0f}" width="{w * .26:.0f}" height="{h * .22:.0f}" rx="5" fill="#f4f4f4" '
+          f'transform="rotate(-10 {w * .5:.0f} {h * .6:.0f})"/>'
+          f'<rect x="{w * .5:.0f}" y="{h * .62:.0f}" width="{w * .26:.0f}" height="5" fill="#1f4fa8" transform="rotate(-10 {w * .5:.0f} {h * .6:.0f})"/>'
+          f'<circle cx="{w * .7:.0f}" cy="{h * .74:.0f}" r="6" fill="#111"/>')
+    b += f'<path d="M{w * .49:.0f} {h * .4:.0f} l4 10 l8 -6 l-2 10 l10 2 l-9 6" fill="none" stroke="#d62828" stroke-width="3"/>'
+    return _svg(w, h, b, "#9fd0f0")
+
+
+def pope(w, h):
+    """Paul VI Hall: the stage, an orchestra and rows of guests."""
+    b = _grad("pp", "#3a2a1c", "#7b5a3a")
+    b += f'<rect width="{w}" height="{h}" fill="url(#gpp)"/>'
+    # the hall's curved roof ribs
+    for i in range(7):
+        b += f'<path d="M{w * i / 6:.0f} 0 Q{w * .5:.0f} {h * .42:.0f} {w - w * i / 6:.0f} 0" fill="none" stroke="#c9a46a" stroke-width="1" opacity=".5"/>'
+    b += f'<rect x="{w * .2:.0f}" y="{h * .3:.0f}" width="{w * .6:.0f}" height="{h * .2:.0f}" fill="#e9dcc2"/>'
+    b += f'<circle cx="{w * .5:.0f}" cy="{h * .36:.0f}" r="5" fill="#fff"/><rect x="{w * .5 - 5:.0f}" y="{h * .38:.0f}" width="10" height="{h * .11:.0f}" fill="#fff"/>'
+    for i in range(9):
+        b += f'<circle cx="{w * .25 + i * w * .0625:.0f}" cy="{h * .46:.0f}" r="3" fill="#4a3520"/>'
+    for r in range(3):
+        for i in range(14):
+            b += f'<circle cx="{w * .04 + i * w * .07:.0f}" cy="{h * (.66 + r * .12):.0f}" r="{5 + r}" fill="#1e1610"/>'
+    for x, y in [(.12, .2), (.84, .18), (.74, .3)]:
+        b += f'<text x="{w * x:.0f}" y="{h * y:.0f}" font-family="DejaVu Sans" font-size="16" fill="#ffd77a">♪</text>'
+    return _svg(w, h, b, "#3a2a1c")
+
+
 SCENES = {f.__name__: f for f in [ukraine, rekodiq, forthood, gaza, tunnel, riyadh, tanker, gambia, convoy, doha,
-                                  bitcoin, football, f1, cipher, asteroid]}
+                                  bitcoin, football, f1, cipher, asteroid, sudan, uganda, pope]}
